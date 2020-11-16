@@ -26,7 +26,7 @@ Het is de bedoeling dat het product opgeleverd wordt eind blok 2(Eind januari)
 
 ### Samenwerken
 
-- Roel Meijns - Coderen / Design
+- Roel Meijns - Coderen / Design / Documentatie
 - Neanke Veenstra - Design
 - Leonie Smit - Design
-- Sander Oostenbrink - Coderen
+- Sander Oostenbrink - Coderen / Documentatie
