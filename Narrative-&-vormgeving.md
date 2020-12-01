@@ -40,3 +40,7 @@ Elementen die geanimeerd kunnen worden binnen dit thema:
 * wolken -> schuiven
 * lasapparaat -> vonken (kleine sterren scalen of opacity aanpassen)
 
+### MOODBOARD/STIJLGIDS
+
+![moodboard zerostate variatie](https://user-images.githubusercontent.com/19665102/100720731-b77a9900-33be-11eb-96aa-a1cea1897ab2.png)
+
