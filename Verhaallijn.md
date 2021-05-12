@@ -13,7 +13,9 @@ De tekst luid als volgt: _'Howdy space cadet! Tof dat je geïnteresseerd bent in
 Onder de tekst krijgt de gebruiker twee keuzes. De eerste keuze is de 'vertel meer' knop. Deze knop brengr je naar het volgende deel van de website. De andere keuze brengt je gelijk door naar de coding challenge. 
 
 **Screenshot deel 1**
+
 ![](https://github.com/cmda-minor-web/intake-tool-zero-state/blob/master/artwork/screenshot1.PNG)
+
 ### Gebruikte svg's
 
 <img src="https://github.com/cmda-minor-web/intake-tool-zero-state/blob/master/artwork/svg/raket.svg" height="300" />
