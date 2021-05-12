@@ -34,6 +34,8 @@ De raket landt op de planeet, de deur gaat open en de welder en nerd zweven uit 
 
 **Screenshot deel 2**
 
+![](https://github.com/cmda-minor-web/intake-tool-zero-state/blob/master/artwork/screenshot2.PNG)
+
 ### Gebruikte svg's
 
 <img src="https://github.com/cmda-minor-web/intake-tool-zero-state/blob/master/artwork/svg/raket.svg" height="300" />
