@@ -58,7 +58,7 @@ Na het ophalen van de vragen worden er 3 belangrijke classes aangeroepen **Globa
 * **CategoryContainer:** Dit zijn alle Category Containers die worden geladen aan de hand van de `type` property uit de `questions.json`. Alle vragen met desbetreffende type worden in deze container gestopt.
 * **CategoriesMenu:** Alle unieke `types` uit de `questions.json` worden hier gegeneerd, zodat de gebruiker een keuze kunt maken welke soort vragen hij/zij wilt beantwoorden.
 
-## GlobalState
+## GlobalState.js
 Zoals hierboven werd beschreven. Hier wordt het huidige state van de component bijgehouden(welke scherm is active en de score)
 
 ```js
@@ -124,7 +124,7 @@ export class GlobalState {
 * **setVisibleContainer:** De juiste scherm (div elementen) weergeven aan de gebruiker. Deze methode wordt aangeroepen als de gebruiker op terug klikt of  naar de volgende vraag gaat of een keuze maakt uit de categorieën menu.
 * **init:** Deze methode word direct aangeroepen bij het starten van deze class
 
-## CategoryContainer
+## CategoryContainer.js
 In deze class worden categorieën aangemaakt aan de hand van de json file. Alle vragen die bij deze category horen worden hierin ook aangemaakt met een aparte class genaamd `Question`.
 ```js
 import { Question } from "./Question.js"
@@ -180,3 +180,66 @@ export class CategoryContainer{
 * **showQuestion:** Laat huidige vraag zien
 * **setQuestion:** Veranderen van vraag.
 * **init:** Deze methode word direct aangeroepen bij het starten van deze class
+
+### Question.js
+
+```
+import { Option } from "./Option.js"
+
+export class Question{
+   constructor(data, container, questions, setQuestion, globalState){
+      this.template = document.body.querySelector('#question-template')
+      this.question = this.template.content.querySelector('.question')
+      this.data = data
+      this.container = container
+      this.questions = questions
+      this.setQuestion = setQuestion
+      this.globalState = globalState
+      this.options = []
+      this.init()
+   }
+   createQuestions(){
+      this.question = this.question.cloneNode(true)
+      this.options_container = this.question.querySelector('.options-container')
+      this.question.querySelector('h3').textContent = this.data.question
+      this.options = this.data.options.map((o, i) => 
+         new Option(
+            o, 
+            this.options_container,
+            i,
+            this.data,
+            this.correct.bind(this),
+            this.wrong.bind(this),
+            this.alreadyCorrectlyAnswered
+         )
+      )
+      this.container.insertAdjacentElement('beforeend', this.question)
+   }
+   correct(points){
+      this.options.forEach(opt=> opt.alreadyCorrectlyAnswered = true)
+      this.setControlState()
+      this.globalState.correct(points)
+   }
+   wrong(points){
+      this.globalState.wrong(points)
+   }
+   setControlState(){
+      if(this.questions.indexOf(this.data) + 1 !== this.questions.length){
+         this.question.querySelector('.next').classList.remove('disabled')
+      }
+   }
+   init(){
+      this.createQuestions()
+      if(this.questions.indexOf(this.data) > 0){
+         this.question.querySelector('.prev').classList.remove('disabled')
+      }
+      this.question.querySelector('.progress').textContent = `${this.questions.indexOf(this.data)+1} / ${this.questions.length}`
+      this.question.querySelector('.next').addEventListener('click',()=> 
+         this.setQuestion(true)
+      )
+      this.question.querySelector('.prev').addEventListener('click',()=> 
+         this.setQuestion(false)
+      )
+   }
+}
+```
