@@ -53,8 +53,11 @@ fetch('./questions.json')
 ```
 
 Na het ophalen van de vragen worden er 3 belangrijke classes aangeroepen **GlobalState**, **CategoryContainer**, en de **CategoriesMenu**.
+
 **GlobalState:** Dit is de Globale State van de vragen component. Hier wordt de score bijgehouden en welke CategoryContainer of Menu op dit moment active is.
+
 **CategoryContainer:** Dit zijn alle Category Containers die worden geladen aan de hand van de `type` property uit de `questions.json`. Alle vragen met desbetreffende type worden in deze container gestopt.
+
 **CategoriesMenu:** Alle unieke `types` uit de `questions.json` worden hier gegeneerd, zodat de gebruiker een keuze kunt maken welke soort vragen hij/zij wilt beantwoorden.
 
 ## GlobalState
