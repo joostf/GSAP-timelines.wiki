@@ -1,6 +1,6 @@
-Hier word de code uitgelegd over de vragen component.
+Hier word de code uitgelegd over de vragen component. Elke file in de `text-cloud` directory word hierin beschreven.
 
-## JSON file
+## questions.json
 Wellicht is dit de belangrijkste onderdeel van de Vragen component. In de `root`van het project dien je een `questions.json` aan te maken. Alle categorieën en vragen worden gegeneerd aan de hand van deze JSON file. De JSON file **moet** volgende propertie's hebben:
 
 ```json
@@ -22,3 +22,5 @@ Wellicht is dit de belangrijkste onderdeel van de Vragen component. In de `root`
 * **options[Array[String]]:** De mogelijke antwoorden van de vraag
 * **answer[Number]:** Juiste antwoord in Array index. Dus als de eerste option correct is dan vul je hier 0 in
 * **point[Number]:** Hoeveel punten krijg je voor deze vraag
+
+## Index.js
