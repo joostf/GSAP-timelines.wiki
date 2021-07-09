@@ -1,4 +1,4 @@
-Hier word de code uitgelegd over de vragen component. Elke file in de `text-cloud` directory word hierin beschreven.
+Hier word de code uitgelegd over de vragen component. Elke file in de `text-cloud` directory word hierin beschreven. De files worden op chronologische volgorde beschreven aan de hand van de importance.
 
 ## questions.json
 Wellicht is dit de belangrijkste onderdeel van de Vragen component. In de `root`van het project dien je een `questions.json` aan te maken. Alle categorieën en vragen worden gegeneerd aan de hand van deze JSON file. De JSON file **moet** volgende propertie's hebben:
