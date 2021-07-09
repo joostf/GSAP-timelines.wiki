@@ -17,8 +17,8 @@ Wellicht is dit de belangrijkste onderdeel van de Vragen component. In de `root`
 }
 ```
 
-* **type:** [String] De categorieën vragen worden gemaakt aan de hand van de `type` property. Alle vragen die deze type hebben worden vervolgens in deze categorie container gestopt.
-* **question:** [String] De vraag van het object
-* **options:** [Array[String]] De mogelijke antwoorden van de vraag
-* **answer:** [Number] Juiste antwoord in Array index. Dus als de eerste option correct is dan vul je hier 0 in
-* **point:** [Number] Hoeveel punten krijg je voor deze vraag
+* **type[String]:** De categorieën vragen worden gemaakt aan de hand van de `type` property. Alle vragen die deze type hebben worden vervolgens in deze categorie container gestopt.
+* **question[String]:**De vraag van het object
+* **options[Array[String]]:** De mogelijke antwoorden van de vraag
+* **answer[Number]:** Juiste antwoord in Array index. Dus als de eerste option correct is dan vul je hier 0 in
+* **point[Number]:** Hoeveel punten krijg je voor deze vraag
