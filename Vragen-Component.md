@@ -125,7 +125,7 @@ export class GlobalState {
 * **init:** Deze methode word direct aangeroepen bij het starten van deze class
 
 ## CategoryContainer
-
+In deze class worden categorieën aangemaakt aan de hand van de json file. Alle vragen die bij deze category horen worden hierin ook aangemaakt met een aparte class genaamd `Question`.
 ```js
 import { Question } from "./Question.js"
 
@@ -140,12 +140,6 @@ export class CategoryContainer{
       this.category_container.classList.add('category')
       this.category_container.dataset.category = type
       this.init()
-   }
-   createAnswer(content){
-      const option = document.createElement('div')
-      option.classList.add('answer')
-      option.textContent = content
-      return option
    }
    createQuestions(){
       this.questions.forEach(q=>{
@@ -182,3 +176,7 @@ export class CategoryContainer{
    }
 }
 ```
+* **createQuestions:** Creeëren van vragen containers met de `Question` class
+* **showQuestion:** Laat huidige vraag zien
+* **setQuestion:** Veranderen van vraag.
+* **init:** Deze methode word direct aangeroepen bij het starten van deze class
